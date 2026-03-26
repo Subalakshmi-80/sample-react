@@ -1,0 +1,17 @@
+# dependencies
+node_modules
+
+# env
+.env
+backend/.env
+frontend/.env
+
+# build
+build
+dist
+
+# uploads (PDFs)
+backend/uploads/
+
+# logs
+*.log

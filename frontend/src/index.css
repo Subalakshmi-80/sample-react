@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌟 App Background */
+body {
+  @apply bg-gray-50 text-gray-800;
+  font-family: 'Inter', sans-serif;
+}
+
+/* 🧾 Card */
+.card {
+  @apply bg-white rounded-2xl shadow-sm border p-6;
+}
+
+/* 🔥 Primary Button */
+.btn-primary {
+  @apply bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition;
+}
+
+/* 🧠 Input */
+.input {
+  @apply w-full border rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-400 outline-none;
+}
